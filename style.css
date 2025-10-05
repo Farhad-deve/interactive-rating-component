@@ -1,0 +1,182 @@
+
+:root {
+    /* Colors */
+    --white: #ffffff;
+    --grey500: #959eacff;
+    --grey900: #252d37ff;
+    --grey950: #121417ff;
+    --orange500: #fb7413ff;
+
+    /* Font weights */
+    --font-w-400: 400;
+    --font-w-700: 700;
+}
+
+* {
+    font-family: "Overpass", sans-serif;
+}
+body {
+    background-color: var(--grey950);
+}
+
+/* Reusable classes */
+
+.d-none {
+    display: none;
+}
+.d-flex {
+    display: flex;
+}
+.flex-column {
+    flex-direction: column;
+}
+.flex-center {
+    justify-content: center;
+    align-items: center;
+}
+.just-c-s-b {
+    justify-content: space-between;
+}
+
+/* Gap classes */
+.gap-05r {
+    gap: 0.5rem;
+}
+
+/* Color classes */
+
+.color-w {
+    color: var(--white);
+}
+
+.color-gray500 {
+    color: var(--grey500);
+}
+
+.color-gray950 {
+    color: var(--grey950);
+}
+
+.color-orange500 {
+    color: var(--orange500);
+}
+
+/* Background color classes */
+
+.bg-gray900 {
+    background-color: var(--grey900);
+}
+
+.bg-orange500 {
+    background-color: var(--orange500);
+}
+
+/* Position classes */
+
+.pos-a {
+    position: absolute;
+}
+.center {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Font weight classes */
+
+.font-w-400 {
+    font-weight: var(--font-w-400);
+}
+.font-w-700 {
+    font-weight: var(--font-w-700);
+}
+
+/* Padding and Margin classes */
+
+.mar-0 {
+    margin: 0;
+}
+
+/* Other */
+
+.circle {
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(149, 158, 172, 0.15);
+    border-radius: 50%;
+}
+
+.line-height-1-4 {
+    line-height: 1.4;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ---------- ---------- */
+
+main {
+    padding: clamp(1rem, 3vw, 3rem);
+    border-radius: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+button:hover {
+    background-color: var(--orange500);
+}
+button:hover a {
+    color: var(--grey950);
+}
+button:focus {
+    background-color: var(--white);
+}
+button:focus a {
+    color: var(--grey950);
+}
+
+.long-btn {
+    width: 100%;
+    padding: 0.7rem;
+    margin-top: 3.5vh;
+    border-radius: 20px;
+}
+.long-btn:hover {
+    background-color: var(--white);
+}
+.rating {
+    background-color: rgba(149, 158, 172, 0.15);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+}
+
+@media (max-width: 480px) {
+    .hide-mob {
+        display: none;
+    }
+    main {
+        width: 80%;
+    }
+    p {
+        font-size: 14px;
+    }
+    h1 {
+        font-size: 1.5rem;
+    }
+    .circle {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+
+.attribution { font-size: 14px; text-align: center; position: absolute; bottom: 1px; left: 50%; transform: translateX(-50%); color: var(--white);}
+.attribution a { color: #6f80c4; }
